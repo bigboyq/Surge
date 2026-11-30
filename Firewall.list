@@ -13,11 +13,7 @@ DOMAIN-SUFFIX,chromium.org
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,gmodules.com
-DOMAIN-SUFFIX,google.com
-DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,googlevideo.com
-DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,gv.com
 DOMAIN-SUFFIX,gvt0.com
 DOMAIN-SUFFIX,gvt1.com
@@ -30,6 +26,7 @@ DOMAIN-SUFFIX,whatbrowser.org
 DOMAIN-SUFFIX,widevine.com
 DOMAIN-SUFFIX,x.company
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
 IP-ASN,15169,no-resolve
@@ -63,3 +60,8 @@ DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,redircdn.com
 DOMAIN-SUFFIX,t66y.com
 DOMAIN-SUFFIX,v2ex.com
+
+# > FUTU
+DOMAIN-SUFFIX,futuhn.com
+DOMAIN-SUFFIX,futunn.com
+DOMAIN-SUFFIX,futustatic.com
