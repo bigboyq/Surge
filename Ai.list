@@ -33,7 +33,6 @@ DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,labs.google
-DOMAIN,redirector.googlevideo.com
 DOMAIN-SUFFIX,run.app
 DOMAIN-SUFFIX,usercontent.goog
 IP-CIDR,142.251.0.0/16,no-resolve
